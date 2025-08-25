@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости</title>
+    <link rel="stylesheet" href="news.css">
+</head>
+<body>
+    <header class="header">
+      <div class="header-up">
+        <ul>
+          <li>
+            <span>Валюта</span>
+            <select name="" id="">
+              <option value="">СОМ</option>
+              <option value="">РУБЛЬ</option>
+              <option value="">СУМ</option>
+              <option value="">ТЕНГЕ</option>
+            </select>
+          </li>
+          <li>
+            <span>Язык</span>
+            <select name="" id="">
+              <option value="">RU</option>
+              <option value="">ENG</option>
+              <option value="">KG</option>
+            </select>
+          </li>
+          <li>
+            <span>Город</span>
+            <select name="" id="">
+              <option value="">Бишкек</option>
+              <option value="">Ош</option>
+              <option value="">Баткен</option>
+              <option value="">Талас</option>
+            </select>
+          </li>
+          <li>
+            <img src="../home/images/heart.png" alt="" class="logo" />
+            <span>Закладки</span>
+          </li>
+          <li>
+            <img src="../home/images/delivery.png" alt="" class="logo" />
+            <span>Доставка и оплата</span>
+          </li>
+          <li>
+            <img src="../home/images/phone.png" alt="" class="logo" />
+            <span>Контакты</span>
+          </li>
+          <li>
+            <img src="../home/images/login.png" alt="" class="logo" />
+            <span>Вход |</span>
+            <span>Регистрация</span>
+          </li>
+        </ul>
+      </div>
+      <div class="header-down">
+        <img src="../home/images/flowers-logo.png" class="start-logo" />
+        <div class="header-down-center">
+          <div class="inputs-center">
+            <input
+              type="text"
+              placeholder="Поиск по категориям"
+              class="input category"
+            />
+            <input
+              type="text"
+              placeholder="Поиск по товарам"
+              class="input products"
+            />
+          </div>
+          <ul>
+            <li>
+              <a href="./../catalog/catalog.html" id="catalog-product"
+                >Акции</a
+              >
+            </li>
+            <li><a href="./../forum/forum.html">Форум</a></li>
+            <li><a href="./../review/review.html">Отзывы</a></li>
+            <li><a href="./../action/action.html">Акции</a></li>
+            <li><a href="./../news/news.html">Новости</a></li>
+            <li><a href="./../information/information.html">Информация</a></li>
+          </ul>
+        </div>
+        <div class="header-down-end">
+          <div class="contacts">
+            <a href="https://www.whatsapp.com/"
+              ><img src="../home/images/whatsapp.jpg" alt=""
+            /></a>
+            <a href="https://www.instagram.com/"
+              ><img src="../home/images/telegram.png" alt=""
+            /></a>
+            <a href="https://web.telegram.org/a/"
+              ><img src="../home/images/instagram.jpg" alt=""
+            /></a>
+            <a href="https://www.facebook.com/"
+              ><img src="../home/images/facebook.jpg" alt=""
+            /></a>
+          </div>
+          <p class="phone">+38 (067) 829 30 30</p>
+          <div class="orders">
+            <a href=""><img src="../home/images/favourite.jpg" alt="" class="favourite"/></a>
+            <span class="card-count">0</span>
+            <a href=""><img src="../home/images/basket.jpg" alt="" class="basket"></a>
+            <span class="cart-count">0</span>
+            <span>₴ 1 520</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+
+    <main class="main">
+        <div class="news-section">
+    <h1>Новости</h1>
+
+    <div class="news-container">
+      <img src="../home/images/flowers-ban.png" alt="Какие цветы под запретом">
+      <img src="../home/images/flowers-save.png" alt="Как сохранить букет">
+      <img src="../home/images/how-to-give.png" alt="Цветочный этикет">
+
+      <img src="../home/images/flowers-ban.png" alt="Какие цветы под запретом">
+      <img src="../home/images/flowers-save.png" alt="Как сохранить букет">
+      <img src="../home/images/how-to-give.png" alt="Цветочный этикет">
+
+      <img src="../home/images/flowers-ban.png" alt="Какие цветы под запретом">
+      <img src="../home/images/flowers-save.png" alt="Как сохранить букет">
+      <img src="../home/images/how-to-give.png" alt="Цветочный этикет">
+    </div>
+
+  </div>
+
+    <section class="pagination-section">
+  <button class="load-more">Ещё 16 новостей</button>
+  <div class="pagination">
+    <span class="arrow left">❮</span>
+    <span class="page current">1</span>
+    <span class="page">2</span>
+    <span class="page">3</span>
+    <span class="page">4</span>
+    <span class="page">5</span>
+    <span class="page">6</span>
+    <span class="page">7</span>
+    <span class="arrow right">❯</span>
+  </div>
+</section>
+
+
+<div class="main-for-map">
+             <div id="map" style="width:93%; height:500px;"></div>
+            <script src="https://maps.api.2gis.ru/2.0/loader.js?pkg=full"></script>
+              <script>
+    const twoGisUrl = "https://2gis.kg/bishkek/search/%D0%A2%D1%83%D1%80%D1%83%D1%81%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2%D0%B0%20109%2F1";
+    const lat = 42.880323, lng = 74.586319;
+    DG.then(function () {
+      const map = DG.map("map", {
+        center: [lat, lng],
+        zoom: 17
+      });
+      DG.marker([lat, lng])
+        .addTo(map)
+        .bindPopup("Турусбекова 109/1")
+        .on("click", () => window.open(twoGisUrl, "_blank"));
+    });
+  </script>
+        </div>
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+    <div class="footer-logo">
+      <img src="../home/images/flowers-logotip.png" alt="" />
+    </div>
+
+    <nav class="footer-nav">
+      <div class="footer-column">
+        <h4>ИНФОРМАЦИЯ</h4>
+        <ul>
+          <li>О НАС</li>
+          <li>ДОСТАВКА И ОПЛАТА</li>
+          <li>ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>СЛУЖБА ПОДДЕРЖКИ</h4>
+        <ul>
+          <li>КАРТА САЙТА</li>
+          <li>ВОЗВРАТ ТОВАРА</li>
+          <li>СВЯЗАТЬСЯ С НАМИ</li>
+          <li>ДЛЯ СОТРУДНИЧЕСТВА</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>ЛИЧНЫЙ КАБИНЕТ</h4>
+        <ul>
+          <li>ЛИЧНЫЙ КАБИНЕТ</li>
+          <li>ИСТОРИЯ ЗАКАЗА</li>
+          <li>ЗАКЛАДКИ</li>
+          <li>СПИСОК НОВОСТЕЙ</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>ДОПОЛНИТЕЛЬНО</h4>
+        <ul>
+          <li>ПОДАРОЧНЫЕ</li>
+          <li>СЕРТИФИКАТЫ</li>
+          <li>АКЦИИ</li>
+          <li>ЦВЕТЫ В ОФИС</li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <div>Copyright © 2021. Все права защищены</div>
+    <div class="payment-methods">
+      <span class="payment-text">Способы оплаты:</span>
+      <img src="../home/images/liqpay.png" alt="" style="width: 50px;">
+      <img src="../home/images/mastercard.png" alt="" style="width: 50px;">
+      <img src="../home/images/maesto.png" alt="" style="width: 50px;">
+      <img src="../home/images/visa-electron.png" alt="" style="width: 50px;">
+      <img src="../home/images/visa.png" alt="" style="width: 50px;">
+    </div>
+  </div>
+    </footer>
+
+
+    <script src="news.js"></script>
+</body>
+</html>

@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flowers</title>
+    <link rel="stylesheet" href="home.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-up">
+        <ul>
+          <li>
+            <span>Валюта</span>
+            <select name="" id="">
+              <option value="">СОМ</option>
+              <option value="">РУБЛЬ</option>
+              <option value="">СУМ</option>
+              <option value="">ТЕНГЕ</option>
+            </select>
+          </li>
+          <li>
+            <span>Язык</span>
+            <select name="" id="">
+              <option value="">RU</option>
+              <option value="">ENG</option>
+              <option value="">KG</option>
+            </select>
+          </li>
+          <li>
+            <span>Город</span>
+            <select name="" id="">
+              <option value="">Бишкек</option>
+              <option value="">Ош</option>
+              <option value="">Баткен</option>
+              <option value="">Талас</option>
+            </select>
+          </li>
+          <li>
+            <img src="./images/heart.png" alt="" class="logo" />
+            <span>Закладки</span>
+          </li>
+          <li>
+            <img src="./images/delivery.png" alt="" class="logo" />
+            <span>Доставка и оплата</span>
+          </li>
+          <li>
+            <img src="./images/phone.png" alt="" class="logo" />
+            <span>Контакты</span>
+          </li>
+          <li>
+            <img src="./images/login.png" alt="" class="logo" />
+            <span>Вход |</span>
+            <span>Регистрация</span>
+          </li>
+        </ul>
+      </div>
+      <div class="header-down">
+        <img src="./images/flowers-logo.png" class="start-logo" />
+        <div class="header-down-center">
+          <div class="inputs-center">
+            <input
+              type="text"
+              placeholder="Поиск по категориям"
+              class="input category"
+            />
+            <input
+              type="text"
+              placeholder="Поиск по товарам"
+              class="input products"
+            />
+          </div>
+          <ul>
+            <li>
+              <a href="./../catalog/catalog.html" id="catalog-product"
+                >Каталог товаров</a
+              >
+            </li>
+            <li><a href="./../forum/forum.html">Форум</a></li>
+            <li><a href="./../review/review.html">Отзывы</a></li>
+            <li><a href="./../action/action.html">Акции</a></li>
+            <li><a href="./../news/news.html">Новости</a></li>
+            <li><a href="./../information/information.html">Информация</a></li>
+          </ul>
+        </div>
+        <div class="header-down-end">
+          <div class="contacts">
+            <a href="https://www.whatsapp.com/"
+              ><img src="./images/whatsapp.jpg" alt=""
+            /></a>
+            <a href="https://www.instagram.com/"
+              ><img src="./images/telegram.png" alt=""
+            /></a>
+            <a href="https://web.telegram.org/a/"
+              ><img src="./images/instagram.jpg" alt=""
+            /></a>
+            <a href="https://www.facebook.com/"
+              ><img src="./images/facebook.jpg" alt=""
+            /></a>
+          </div>
+          <p class="phone">+38 (067) 829 30 30</p>
+          <div class="orders">
+            <a href=""><img src="./images/favourite.jpg" alt="" class="favourite"/></a>
+            <span class="card-count">0</span>
+            <a href=""><img src="./images/basket.jpg" alt="" class="basket"></a>
+            <span class="cart-count">0</span>
+            <span>₴ 1 520</span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Кнопка-бургер -->
+<div class="burger" id="burger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- Модальное меню -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav>
+    <a href="./../catalog/catalog.html">Каталог товаров</a>
+    <a href="./../forum/forum.html">Форум</a>
+    <a href="./../review/review.html">Отзывы</a>
+    <a href="./../action/action.html">Акции</a>
+    <a href="./../news/news.html">Новости</a>
+    <a href="./../information/information.html">Информация</a>
+    <a href="#">Контакты</a>
+  </nav>
+</div>
+    <main class="main">
+      <div class="banners">
+        <div class="banner-up">
+          <img src="./images/banner-1.png" alt="" />
+          <div class="banners-img">
+            <img class="flow flowe" src="./images/banner-2.png" alt="" />
+            <img class="flow" src="./images/banner-3.png" alt="" />
+            <img class="flowe" src="./images/banner-4.png" alt="" />
+            <img src="./images/banner-5.png" alt="" />
+          </div>
+        </div>
+        <div class="banner-down">
+            <img src="./images/photo.png" alt="">
+            <img src="./images/video.png" alt="">
+            <img src="./images/present.png" alt="">
+        </div>
+      </div>
+      <h1 class="action-text">Акция</h1>
+      <div class="action-cards">
+        <div class="card">
+            <img class="flower-img" src="./images/flower1.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>101 красная роза</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>2280 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower2.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>25 розовых пионовидных роз</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>1680 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower3.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Влюбленность</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>1270 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower4.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Конзина все для тебя</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>2020 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower1.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>101 красная роза</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>2280 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower2.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>25 розовых пионовидных роз</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>1680 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower3.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Влюбленность</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>1270 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower4.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Конзина все для тебя</p>
+                <span>
+                    <del>2800 грн</del>
+                    <strong>2020 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+      </div>
+
+
+
+      <h1 class="action-text">Сезонные</h1>
+      <div class="action-cards">
+        <div class="card">
+            <img class="flower-img" src="./images/flower5.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Мечтательница</p>
+                <span>
+                    <strong>2280 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower6.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Корзина солнечного настроения</p>
+                <span>
+                    <strong>1680 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower7.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Цветочная клумба</p>
+                <span>
+                    <strong>1270 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower8.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Конзина Дюймовочка</p>
+                <span>
+                    <strong>2020 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower5.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Мечтательница</p>
+                <span>
+                    <strong>2280 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower6.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Корзина солнечного настроения</p>
+                <span>
+                    <strong>1680 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower7.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Цветочная клумба</p>
+                <span>
+                    <strong>1270 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower8.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Конзина Дюймовочка</p>
+                <span>
+                    <strong>2020 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        
+      </div>
+
+
+
+
+
+      <h1 class="action-text">Подарки</h1>
+      <div class="action-cards">
+        <div class="card">
+            <img class="flower-img" src="./images/cake1.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Торт Наполеон</p>
+                <span>
+                    <strong>2280 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/cake2.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Киевский торт</p>
+                <span>
+                    <strong>1680 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/cake3.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Торт Левантинер</p>
+                <span>
+                    <strong>1270 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/cake4.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Торт на день рождения</p>
+                <span>
+                    <strong>2020 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower5.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Мечтательница</p>
+                <span>
+                    <strong>2280 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower6.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Корзина солнечного настроения</p>
+                <span>
+                    <strong>1680 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower7.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Цветочная клумба</p>
+                <span>
+                    <strong>1270 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+        <div class="card">
+            <img class="flower-img" src="./images/flower8.png" alt="">
+            <div class="images-stars-top">
+                <img src="./images/stars.png" alt="">
+                <img class="img-top" src="./images/top.png" alt="">
+                <img class="img-fav" src="./images/favourite.jpg" alt="">
+            </div>
+            <div class="texts">
+                <p>Конзина Дюймовочка</p>
+                <span>
+                    <strong>2020 грн</strong>
+                </span>
+            </div>
+            <button class="buy">Заказать</button>
+            <a href="">Быстрый заказ</a>
+        </div>
+      </div>
+
+      <div class="forum">
+        <h1 class="forum-text">Форум</h1>
+        <img src="./images/forum.jpg" alt="">
+      </div>
+
+      <div class="main-for-map">
+             <div id="map" style="width:100%; height:420px;"></div>
+            <script src="https://maps.api.2gis.ru/2.0/loader.js?pkg=full"></script>
+              <script>
+    const twoGisUrl = "https://2gis.kg/bishkek/search/%D0%A2%D1%83%D1%80%D1%83%D1%81%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2%D0%B0%20109%2F1";
+    const lat = 42.880323, lng = 74.586319;
+    DG.then(function () {
+      const map = DG.map("map", {
+        center: [lat, lng],
+        zoom: 17
+      });
+      DG.marker([lat, lng])
+        .addTo(map)
+        .bindPopup("Турусбекова 109/1")
+        .on("click", () => window.open(twoGisUrl, "_blank"));
+    });
+  </script>
+        </div>
+    </main>
+      <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="./images/flowers-logotip.png" alt="" />
+    </div>
+
+    <nav class="footer-nav">
+      <div class="footer-column">
+        <h4>ИНФОРМАЦИЯ</h4>
+        <ul>
+          <li>О НАС</li>
+          <li>ДОСТАВКА И ОПЛАТА</li>
+          <li>ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>СЛУЖБА ПОДДЕРЖКИ</h4>
+        <ul>
+          <li>КАРТА САЙТА</li>
+          <li>ВОЗВРАТ ТОВАРА</li>
+          <li>СВЯЗАТЬСЯ С НАМИ</li>
+          <li>ДЛЯ СОТРУДНИЧЕСТВА</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>ЛИЧНЫЙ КАБИНЕТ</h4>
+        <ul>
+          <li>ЛИЧНЫЙ КАБИНЕТ</li>
+          <li>ИСТОРИЯ ЗАКАЗА</li>
+          <li>ЗАКЛАДКИ</li>
+          <li>СПИСОК НОВОСТЕЙ</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>ДОПОЛНИТЕЛЬНО</h4>
+        <ul>
+          <li>ПОДАРОЧНЫЕ</li>
+          <li>СЕРТИФИКАТЫ</li>
+          <li>АКЦИИ</li>
+          <li>ЦВЕТЫ В ОФИС</li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <div>Copyright © 2021. Все права защищены</div>
+    <div class="payment-methods">
+      <span class="payment-text">Способы оплаты:</span>
+      <img src="./images/liqpay.png" alt="" style="width: 50px;">
+      <img src="./images/mastercard.png" alt="" style="width: 50px;">
+      <img src="./images/maesto.png" alt="" style="width: 50px;">
+      <img src="./images/visa-electron.png" alt="" style="width: 50px;">
+      <img src="./images/visa.png" alt="" style="width: 50px;">
+    </div>
+  </div>
+    </footer>
+    <script src="home.js"></script>
+  </body>
+</html>

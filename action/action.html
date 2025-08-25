@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Акции</title>
+  <link rel="stylesheet" href="action.css">
+</head>
+<body>
+    <header class="header">
+      <div class="header-up">
+        <ul>
+          <li>
+            <span>Валюта</span>
+            <select name="" id="">
+              <option value="">СОМ</option>
+              <option value="">РУБЛЬ</option>
+              <option value="">СУМ</option>
+              <option value="">ТЕНГЕ</option>
+            </select>
+          </li>
+          <li>
+            <span>Язык</span>
+            <select name="" id="">
+              <option value="">RU</option>
+              <option value="">ENG</option>
+              <option value="">KG</option>
+            </select>
+          </li>
+          <li>
+            <span>Город</span>
+            <select name="" id="">
+              <option value="">Бишкек</option>
+              <option value="">Ош</option>
+              <option value="">Баткен</option>
+              <option value="">Талас</option>
+            </select>
+          </li>
+          <li>
+            <img src="../home/images/heart.png" alt="" class="logo" />
+            <span>Закладки</span>
+          </li>
+          <li>
+            <img src="../home/images/delivery.png" alt="" class="logo" />
+            <span>Доставка и оплата</span>
+          </li>
+          <li>
+            <img src="../home/images/phone.png" alt="" class="logo" />
+            <span>Контакты</span>
+          </li>
+          <li>
+            <img src="../home/images/login.png" alt="" class="logo" />
+            <span>Вход |</span>
+            <span>Регистрация</span>
+          </li>
+        </ul>
+      </div>
+      <div class="header-down">
+        <img src="../home/images/flowers-logo.png" class="start-logo" />
+        <div class="header-down-center">
+          <div class="inputs-center">
+            <input
+              type="text"
+              placeholder="Поиск по категориям"
+              class="input category"
+            />
+            <input
+              type="text"
+              placeholder="Поиск по товарам"
+              class="input products"
+            />
+          </div>
+          <ul>
+            <li>
+              <a href="./../catalog/catalog.html" id="catalog-product"
+                >Акции</a
+              >
+            </li>
+            <li><a href="./../forum/forum.html">Форум</a></li>
+            <li><a href="./../review/review.html">Отзывы</a></li>
+            <li><a href="./../action/action.html">Акции</a></li>
+            <li><a href="./../news/news.html">Новости</a></li>
+            <li><a href="./../information/information.html">Информация</a></li>
+          </ul>
+        </div>
+        <div class="header-down-end">
+          <div class="contacts">
+            <a href="https://www.whatsapp.com/"
+              ><img src="../home/images/whatsapp.jpg" alt=""
+            /></a>
+            <a href="https://www.instagram.com/"
+              ><img src="../home/images/telegram.png" alt=""
+            /></a>
+            <a href="https://web.telegram.org/a/"
+              ><img src="../home/images/instagram.jpg" alt=""
+            /></a>
+            <a href="https://www.facebook.com/"
+              ><img src="../home/images/facebook.jpg" alt=""
+            /></a>
+          </div>
+          <p class="phone">+38 (067) 829 30 30</p>
+          <div class="orders">
+            <a href=""><img src="../home/images/favourite.jpg" alt="" class="favourite"/></a>
+            <span class="card-count">0</span>
+            <a href=""><img src="../home/images/basket.jpg" alt="" class="basket"></a>
+            <span class="cart-count">0</span>
+            <span>₴ 1 520</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+
+    
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Букеты</h2>
+      <ul>
+        <li>Букеты из роз</li>
+        <li>Букеты из хризантем</li>
+        <li>Букеты из альстромерии</li>
+        <li>Букеты из гербер</li>
+        <li>Букеты из ирисов</li>
+        <li>Букеты из пионов</li>
+        <li>Букеты из эустомы</li>
+        <li>Букеты из тюльпанов</li>
+        <li>Букеты из орхидей</li>
+        <li>Букеты из гортензий</li>
+        <li>Дизайнерские букеты</li>
+      </ul>
+    </aside>
+
+
+
+
+
+    <!-- Бургер -->
+<div class="mobile-header">
+  <div class="burger" id="burger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</div>
+
+<!-- Мобильное меню -->
+<div class="mobile-filter-menu" id="mobileMenu">
+  <div class="mobile-menu-header">
+    <span>Фильтр</span>
+    <button class="close-menu" id="closeMenu">×</button>
+  </div>
+
+  <button class="reset-filter">Сбросить фильтр</button>
+
+  <div class="filter-section">
+    <div class="filter-item">Кому <span>Маме</span></div>
+    <div class="filter-item">По цвету <span>Розовые розы</span></div>
+    <div class="filter-item">Повод <span>8 марта</span></div>
+  </div>
+
+  <ul class="filter-categories">
+    <li>Букеты</li>
+    <li>Розы</li>
+    <li>Цветы в коробке</li>
+    <li>Композиции</li>
+    <li>Подарки</li>
+    <li>Подарочные корзины</li>
+    <li>Букеты невесты</li>
+    <li>Вкусные букеты</li>
+  </ul>
+</div>
+
+<!-- Затемнение -->
+<div class="overlay" id="overlay"></div>
+
+
+
+
+
+    <main class="main-content">
+      <h1>Акции</h1>
+      <div class="filters">
+        <div>Кому: <b>Маме</b></div>
+        <div>По цвету: <b>Розовые букеты</b></div>
+        <div>Повод: <b>8 марта</b></div>
+        <div>Сортировка: <b>Популярность</b></div>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="../home/images/flower1.png" alt="">
+          <h3>101 красная роза</h3>
+          <div class="price">
+            <span class="old-price">2880 грн</span>
+            <span class="new-price">2280 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower2.png" alt="">
+          <h3>25 розовых пионовидных роз</h3>
+          <div class="price">
+            <span class="old-price">2800 грн</span>
+            <span class="new-price">1680 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower3.png" alt="">
+          <h3>Влюбленность</h3>
+          <div class="price">
+            <span class="old-price">2800 грн</span>
+            <span class="new-price">1270 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower4.png" alt="">
+          <h3>Мечтательница</h3>
+          <div class="price">
+            <span class="new-price">2280 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower6.png" alt="">
+          <h3>Корзина солнечного настроения</h3>
+          <div class="price">
+            <span class="new-price">1680 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower7.png" alt="">
+          <h3>Цветочная клумба</h3>
+          <div class="price">
+            <span class="new-price">1270 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+        <div class="product-card">
+          <img src="../home/images/flower1.png" alt="">
+          <h3>101 красная роза</h3>
+          <div class="price">
+            <span class="old-price">2880 грн</span>
+            <span class="new-price">2280 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower2.png" alt="">
+          <h3>25 розовых пионовидных роз</h3>
+          <div class="price">
+            <span class="old-price">2800 грн</span>
+            <span class="new-price">1680 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower3.png" alt="">
+          <h3>Влюбленность</h3>
+          <div class="price">
+            <span class="old-price">2800 грн</span>
+            <span class="new-price">1270 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower4.png" alt="">
+          <h3>Мечтательница</h3>
+          <div class="price">
+            <span class="new-price">2280 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower6.png" alt="">
+          <h3>Корзина солнечного настроения</h3>
+          <div class="price">
+            <span class="new-price">1680 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+
+        <div class="product-card">
+          <img src="../home/images/flower7.png" alt="">
+          <h3>Цветочная клумба</h3>
+          <div class="price">
+            <span class="new-price">1270 грн</span>
+          </div>
+          <button>Заказать</button>
+        </div>
+      </div>
+  </div>
+
+
+
+  <section class="pagination-section">
+  <button class="load-more">Ещё 16 товаров</button>
+  <div class="pagination">
+    <span class="arrow left">❮</span>
+    <span class="page current">1</span>
+    <span class="page">2</span>
+    <span class="page">3</span>
+    <span class="page">4</span>
+    <span class="page">5</span>
+    <span class="page">6</span>
+    <span class="page">7</span>
+    <span class="arrow right">❯</span>
+  </div>
+</section>
+
+
+
+
+
+  <section class="roses-section">
+  <div class="roses-wrapper">
+    <p class="roses-text">
+      Как же прекрасна роза! Несмотря на существование огромного количества сортов декоративных растений,
+      «королева» остаётся самой востребованной и любимой. Букет из роз – однозначно беспроигрышный вариант.
+      Он покорит сердце как девушек, так и зрелой женщины. Чем больше единиц в композиции, тем сильнее эмоции
+      и представительности прекрасного пола! Оформление и внешний вид растений играют тоже не последнюю роль.
+      Всегда чувствуется, когда букет составлен профессионально и с любовью. Хотите сделать приятный сюрприз и
+      вызвать бурный восторг? Смело заказывайте букет из роз с доставкой к порогу любимой женщины. Наши флористы
+      с любовью создают композиции, вкладывая частицу своего сердца и души. Цветочный подарок от компании
+      Flowers-Ukraine состоит только из свежесрезанных растений и излучает положительную энергетику.
+    </p>
+    <h2 class="roses-title">Когда уместно заказать букет роз?</h2>
+    <p class="roses-text">
+      То может быть лучше момента, когда курьер стоит у порога с огромным букетом роз? В такой ситуации на лице возникает
+      удивление, а в голове — вопрос: <a href="#">«Кто же заказал на дом эти прекрасные цветы?»</a> Радость – вот внутреннее
+      состояние получателя. <a href="#">Заказать букет роз с доставкой на конкретный адрес</a> в том или ином городе Украины можно
+      с поводом или без. Он станет красивым жестом от мужчины, подтверждением значительности даты и величия торжества.
+    </p>
+    <a href="#" class="roses-readmore">Читать далее</a>
+  </div>
+</section>
+
+
+<div class="main-for-map">
+             <div id="map" style="width:93%; height:500px;"></div>
+            <script src="https://maps.api.2gis.ru/2.0/loader.js?pkg=full"></script>
+              <script>
+    const twoGisUrl = "https://2gis.kg/bishkek/search/%D0%A2%D1%83%D1%80%D1%83%D1%81%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2%D0%B0%20109%2F1";
+    const lat = 42.880323, lng = 74.586319;
+    DG.then(function () {
+      const map = DG.map("map", {
+        center: [lat, lng],
+        zoom: 17
+      });
+      DG.marker([lat, lng])
+        .addTo(map)
+        .bindPopup("Турусбекова 109/1")
+        .on("click", () => window.open(twoGisUrl, "_blank"));
+    });
+  </script>
+        </div>
+</main>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="../home/images/flowers-logotip.png" alt="" />
+    </div>
+
+    <nav class="footer-nav">
+      <div class="footer-column">
+        <h4>ИНФОРМАЦИЯ</h4>
+        <ul>
+          <li>О НАС</li>
+          <li>ДОСТАВКА И ОПЛАТА</li>
+          <li>ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>СЛУЖБА ПОДДЕРЖКИ</h4>
+        <ul>
+          <li>КАРТА САЙТА</li>
+          <li>ВОЗВРАТ ТОВАРА</li>
+          <li>СВЯЗАТЬСЯ С НАМИ</li>
+          <li>ДЛЯ СОТРУДНИЧЕСТВА</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>ЛИЧНЫЙ КАБИНЕТ</h4>
+        <ul>
+          <li>ЛИЧНЫЙ КАБИНЕТ</li>
+          <li>ИСТОРИЯ ЗАКАЗА</li>
+          <li>ЗАКЛАДКИ</li>
+          <li>СПИСОК НОВОСТЕЙ</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>ДОПОЛНИТЕЛЬНО</h4>
+        <ul>
+          <li>ПОДАРОЧНЫЕ</li>
+          <li>СЕРТИФИКАТЫ</li>
+          <li>АКЦИИ</li>
+          <li>ЦВЕТЫ В ОФИС</li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <div>Copyright © 2021. Все права защищены</div>
+    <div class="payment-methods">
+      <span class="payment-text">Способы оплаты:</span>
+      <img src="../home/images/liqpay.png" alt="" style="width: 50px;">
+      <img src="../home/images/mastercard.png" alt="" style="width: 50px;">
+      <img src="../home/images/maesto.png" alt="" style="width: 50px;">
+      <img src="../home/images/visa-electron.png" alt="" style="width: 50px;">
+      <img src="../home/images/visa.png" alt="" style="width: 50px;">
+    </div>
+  </div>
+    </footer>
+
+  <script src="action.js"></script>
+</body>
+</html>
